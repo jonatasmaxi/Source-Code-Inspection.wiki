@@ -729,7 +729,7 @@
     2.1 Diagrama de Classes Principal
 </h2>
 <p align="center">
-    <img width="566" height="287" src="http://i.imgur.com/qsoqNvU.png"/>
+    <img width="566" height="287" src="http://i.imgur.com/rglk8zj.png"/>
 </p>
 <h2>
     2.2 Diagrama de Classes de interação
