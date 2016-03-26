@@ -40,7 +40,7 @@
     1.2 Diagrama dos Casos de Uso
 </h2>
 <p align="center">
-    <img width="262" height="239" src="http://imgur.com/OOzgJ8c"/>
+    <img width="262" height="239" src="http://i.imgur.com/COVIssF.png"/>
 </p>
 <h2>
     1.3 Especificação dos Casos de Uso
